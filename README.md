@@ -8,10 +8,12 @@ I combine experience in information systems, technical operations and data analy
 
 | Project | What it solves |
 |---|---|
+| **[Pult Sourcer](projects/pult-sourcer.md)** | A multilingual dashboard for managing job posts across Facebook groups, scheduling publication and checking uncertain results before retrying. |
+| **[Secretary](projects/secretary.md)** | An AI-assisted recruiting workflow that reconciles applications and feedback, flags decisions for review and reports on sourcing performance. |
 | **[re-Mila](projects/re-mila.md)** | A personal Hebrew vocabulary trainer with interactive exercises, audio and images, a managed dictionary and individual learning progress. |
 | **[RESONANCE](projects/resonance.md)** | A choir management system that brings membership, attendance, payments, repertoire and Telegram reminders into one workflow. |
 
-Both applications are deployed and in active use. Their case studies describe the product decisions, technical architecture, testing and migration to independent hosting. Production repositories and personal data remain private.
+All four projects are in active use. The case studies cover workflow design, implementation, testing and operational decisions. Production repositories and personal data remain private.
 
 ## Skills
 
