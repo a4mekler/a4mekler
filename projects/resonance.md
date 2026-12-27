@@ -1,6 +1,6 @@
 # RESONANCE | Choir management assistant
 
-**Independent project · Product design, workflow automation and AI-assisted development · Deployed**
+**Sole developer · Product design, workflow automation and AI-assisted development · Deployed**
 
 ## Problem
 
