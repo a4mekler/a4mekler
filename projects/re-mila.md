@@ -1,6 +1,6 @@
 # re-Mila | Hebrew vocabulary trainer
 
-**Personal project · Product design and AI-assisted development · Deployed**
+**Sole developer · Product design and AI-assisted development · Deployed**
 
 ## Problem
 
