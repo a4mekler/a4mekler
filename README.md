@@ -10,8 +10,8 @@ I started out building database applications in Delphi and SQL. Today I use AI-a
 
 ## Key achievements
 
-- **Four projects in active use** across recruiting, language learning and choir management.
-- **Two recruiting tools** where I joined as a user and consultant and became the sole developer within days.
+- **Sole developer of four projects in active use** across recruiting, language learning and choir management.
+- I joined **Pult Sourcer and Secretary** as a user and consultant and took over development of both tools within days.
 - **A team of 10** managed in a technical department, where I introduced operating procedures, a knowledge base and performance metrics.
 - **About 20 years of use without maintenance** for the personnel database I developed as part of my graduation project.
 
